@@ -9,7 +9,7 @@ import type { PromiseType } from "@/type/PromiseType"
 import { useState } from "react"
 
 function App() {
-	const [name, setName] = useState("")
+	const [inputName, setInputName] = useState("")
 	const [page, setPage] = useState(1)
 
 	const { data, isLoading, error } = useFetch<PromiseType>(
@@ -17,7 +17,7 @@ function App() {
 	)
 
 	const filteredCharacter = data?.results.filter((char) => {
-		const normalizedName = name.trim().toLocaleLowerCase()
+		const normalizedName = inputName.trim().toLocaleLowerCase()
 		const normalizedCharacterName = char.name.trim().toLocaleLowerCase()
 		return normalizedCharacterName.includes(normalizedName)
 	})
@@ -27,7 +27,7 @@ function App() {
 
 	const handleSubmit = (formData: FormData) => {
 		const name = formData.get("name")
-		setName(name?.toString() || "")
+		setInputName(name?.toString() || "")
 	}
 
 	if (isLoading) {
@@ -37,9 +37,15 @@ function App() {
 	return (
 		<main className="max-w-[900px] mx-auto px-4">
 			{/* form with filters */}
-			<FormContainer handleSubmit={handleSubmit} setName={setName} />
+			<FormContainer
+				handleSubmit={handleSubmit}
+				setName={setInputName}
+				setPage={setPage}
+				page={page}
+				searchedValue={inputName}
+			/>
 			{/* filter info */}
-			<FilterInfo searchedValue={name} data={filteredCharacter} />
+			<FilterInfo searchedValue={inputName} data={filteredCharacter} />
 			{/* cards */}
 			<CardContainer data={filteredCharacter} />
 			{/* next and previous buttons */}
