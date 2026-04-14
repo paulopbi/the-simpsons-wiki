@@ -10,19 +10,11 @@
   <img src="https://img.shields.io/badge/bun-353869?style=for-the-badge&logo=bun&logoColor=white" alt="bun" />
 </p>
 
-
-- [The Simpsons Wiki](#the-simpsons-wiki)
-  - [Demonstração](#demonstração)
-  - [Funcionalidades](#funcionalidades)
-  - [Tecnologias](#tecnologias)
-  - [Licença](#licença)
-  - [Contato](#contato)
-
 <br/>
 
 ## The Simpsons Wiki
 
-_The simpsons wiki_ é uma aplicação que permite aos usuários explorar e pesquisar personagens da famosa série de TV _"Os Simpsons"_ a mesma conta com uma lista extensa de personagens, podendo filtrar por nome.
+_The Simpsons Wiki_ é uma aplicação que permite aos usuários explorar e pesquisar personagens da famosa série de TV _"Os Simpsons"_ a mesma conta com uma lista extensa de personagens, podendo filtrar por nome.
 
 Todos os dados vem da API Publica [The Simpsons API](https://thesimpsonsapi.com/), você pode conferir a demonstração abaixo.
 
@@ -31,6 +23,8 @@ Todos os dados vem da API Publica [The Simpsons API](https://thesimpsonsapi.com/
 <div align="center">
   <img src="./public/demo.png" alt="Demonstração"  />
 </div>
+
+<br/>
 
 > Veja o projeto completo [clicando aqui](https://the-simpsons-wiki.vercel.app/)
 
@@ -45,6 +39,7 @@ Todos os dados vem da API Publica [The Simpsons API](https://thesimpsonsapi.com/
 - **Feedback Visual**: Fornece feedback visual ao usuário sobre o estado da aplicação, como carregamento e erros.
 - **Botão de reset**: LRetorna à primeira página.
 - **Botão de limpar**: Limpa o campo de busca.
+- **Controle de interação**: Os botões de interação são desativados quando o usuário não puder realizar uma ação (como carregar mais personagens, limpar o campo de busca, etc).
 - **Custom Hooks**: Hook `useFetch` para gerenciar as requisições à API. 
   - **Generics**: Hook que pode ser reutilizado para qualquer tipo de requisição à API com auxilio do Generics `<T>`. 
   - **Error Handler**: Tratamento de erros com try catch, para que a aplicação não quebre em caso de falha na requisição à API.
