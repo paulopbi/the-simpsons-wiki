@@ -20,10 +20,9 @@ function App() {
 		const normalizedName = inputName.trim().toLocaleLowerCase()
 		const normalizedCharacterName = char.name.trim().toLocaleLowerCase()
 		return normalizedCharacterName.includes(normalizedName)
-	})
+	}) ?? []
 
-	const shouldShowNextPrevButtons =
-		filteredCharacter && filteredCharacter.length > 0
+	const shouldShowNextPrevButtons = !!(filteredCharacter.length > 0)
 
 	const handleSubmit = (formData: FormData) => {
 		const name = formData.get("name")
