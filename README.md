@@ -1,24 +1,21 @@
 <p align="center">
-  <img src="https://img.shields.io/badge/React-353869?style=for-the-badge&logo=react&logoColor=white" alt="React Badge" />
-  <img src="https://img.shields.io/badge/Tailwind-353869?style=for-the-badge&logo=tailwindcss&logoColor=white" alt="Tailwindcss Badge" />
-  <img src="https://img.shields.io/badge/TypeScript-353869?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript Badge" />
-</p>
-
-<p align="center">
-  <img src="https://img.shields.io/badge/Shadcn_UI-353869?style=for-the-badge&logo=shadcnui&logoColor=white" alt="Shadcn UI Badge" />
-  <img src="https://img.shields.io/badge/biome-353869?style=for-the-badge&logo=biome&logoColor=white" alt="biome" />
-  <img src="https://img.shields.io/badge/bun-353869?style=for-the-badge&logo=bun&logoColor=white" alt="bun" />
+  <img src="./public/favicon.png" alt="The simpsons logo" width="48px" height="48px">
+  <br>  
+  The Simpsons Wiki
+  <br>
+  <a href="https://www.linkedin.com/in/paulopbi/" target="_blank">Linkedin</a> • 
+  <a href="https://github.com/paulopbi/" target="_blank">Github</a> •  
+  <a href="https://github.com/paulopbi/the-simpsons-wiki" target="_blank">Repository</a> •  
+  <a href="https://the-simpsons-wiki.vercel.app/" target="_blank">Demo</a>
 </p>
 
 <br/>
 
-## The Simpsons Wiki
+_The Simpsons Wiki_ é uma aplicação que permite aos usuários explorar e pesquisar personagens da famosa série de TV _"Os Simpsons"_, a aplicação conta com uma lista extensa de personagens, podendo filtrar por nome e obter mais informações como _ocupação_, _nome completo_ e _frase icônica_.
 
-_The Simpsons Wiki_ é uma aplicação que permite aos usuários explorar e pesquisar personagens da famosa série de TV _"Os Simpsons"_ a mesma conta com uma lista extensa de personagens, podendo filtrar por nome.
+Todos os dados dos personagens são obtidos da API Pública [The Simpsons API](https://thesimpsonsapi.com/).
 
-Todos os dados vem da API Publica [The Simpsons API](https://thesimpsonsapi.com/), você pode conferir a demonstração abaixo.
-
-### Demonstração
+## Demonstração
 
 <div align="center">
   <img src="./public/demo.png" alt="Demonstração"  />
@@ -26,9 +23,9 @@ Todos os dados vem da API Publica [The Simpsons API](https://thesimpsonsapi.com/
 
 <br/>
 
-> Veja o projeto completo [clicando aqui](https://the-simpsons-wiki.vercel.app/)
+> Imagem de demonstração
 
-### Funcionalidades
+## Funcionalidades
 
 - **Listagem de personagens**: Exibe uma lista de personagens com suas respectivas imagens e informações.
 - **Busca de personagens**: Permite buscar personagens por nome.
@@ -45,7 +42,7 @@ Todos os dados vem da API Publica [The Simpsons API](https://thesimpsonsapi.com/
   - **Error Handler**: Tratamento de erros com try catch, para que a aplicação não quebre em caso de falha na requisição à API.
   - **Loading State**: Estado de carregamento para que a aplicação não quebre em caso de falha na requisição à API.
 
-### Tecnologias
+## Tecnologias
 
 - **React**: Biblioteca de interface de usuário.
 - **TypeScript**: Superset de JavaScript permitindo adicionar tipagem estática.
@@ -54,13 +51,6 @@ Todos os dados vem da API Publica [The Simpsons API](https://thesimpsonsapi.com/
 - **Biome**: Ferramenta de formatação e linting.
 - **Bun**: Gerenciador de pacotes.
 
-### Licença
+## Licença
 
 Este projeto é de código aberto e está disponível sob a licença [MIT](./LICENSE).
-
-### Contato
-
-Me siga nas redes sociais:
-
-- [GitHub](https://github.com/paulopbi)
-- [LinkedIn](https://www.linkedin.com/in/paulopbi/)
